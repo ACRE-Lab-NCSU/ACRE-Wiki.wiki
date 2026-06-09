@@ -1,5 +1,4 @@
-# Mocap System
-We use an OptiTrack Motion Capture system. For general information, please view the following resources:
+Our lab uses an OptiTrack Motion Capture system. For general information, please view the following resources:
 * [OptiTrack Docs](https://docs.optitrack.com/)
 * [NatNetSDK Docs](https://docs.optitrack.com/developer-tools/natnet-sdk)
 
