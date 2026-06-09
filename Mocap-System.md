@@ -14,7 +14,10 @@ To use data from the mocap system, we developed a system daemon and libraries ca
 - **Client**: Any machine that is connecting to the Motive software over the network.
 - **Network Interface/Interface**: The method of connecting the server to the client. This could be a WiFi card, a network adapter, or an Ethernet cable.
 
-## Motion Capture Computer Installation and Configuration
+#### Motive Calibration
+The motion capture system must be well-calibrated before use. To calibrate the system, please follow the instructions provided by OptiTrack at [https://docs.optitrack.com/motive/calibration](https://docs.optitrack.com/motive/calibration). By convention, we use a **right-handed coordinate** system with the **positive-x** direction pointed towards the back wall of the lab space.
+
+## Networking Configuration
 These instructions assume that you have followed OptiTrack's [instructions](https://docs.optitrack.com/) for installing Motive.
 
 #### Motive Streaming
