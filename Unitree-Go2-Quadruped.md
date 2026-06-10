@@ -3,6 +3,12 @@ For general information about the Unitree Go2, please view these resources
 - **[Unitree Github](https://github.com/unitreerobotics)**
 
 ## SLAM Stack
+#### Overview
+Our SLAM uses the following libraries:
+**Driver**
+- [Unitree ROS2](https://github.com/unitreerobotics/unitree_ros2)
+- [Livox ROS2 Driver](https://prbonn.github.io/rko_lio/pages/ros.html)
+- [Realsense ROS](https://github.com/realsenseai/realsense-ros)
 #### Installation
 1. Install the [acre_slam]() package
 2. Build and run the Docker container:
