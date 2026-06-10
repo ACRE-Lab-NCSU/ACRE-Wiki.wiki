@@ -4,8 +4,7 @@ For general information about the Unitree Go2, please view these resources
 
 ## SLAM Stack
 #### Overview
-Our SLAM uses the following libraries:
-**Driver**
+Our SLAM stack uses the following libraries:
 - [Unitree ROS2](https://github.com/unitreerobotics/unitree_ros2)
 - [Livox ROS2 Driver](https://prbonn.github.io/rko_lio/pages/ros.html)
 - [Realsense ROS](https://github.com/realsenseai/realsense-ros)
