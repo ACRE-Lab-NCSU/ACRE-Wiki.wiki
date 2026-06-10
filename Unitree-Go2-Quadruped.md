@@ -54,7 +54,7 @@ docker run -it --rm acre_slam
 
 #### ROS2 Network Configuration
 Ensure that you have already followed the steps in [Go2 Networking Configuration](go2-networking-configuration)
-1. Run ```ifconfig``` in a terminal and copy the name of your **Network Interface**
+1. Run ```ifconfig``` in a terminal and copy the name of the **Network Interface** connected to the Go2
 2. In ```unitree_setup.bash``` set ```NetworkInterface name="your_interface_name"```
 3. Run ```source ./unitree_setup.bash```
 4. Run ```ros2 topic list``` to test your installation
