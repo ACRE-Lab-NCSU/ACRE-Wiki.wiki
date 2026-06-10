@@ -40,7 +40,7 @@ Our SLAM stack uses the following libraries:
 - [Livox ROS2 Driver](https://prbonn.github.io/rko_lio/pages/ros.html)
 - [Realsense ROS](https://github.com/realsenseai/realsense-ros)
 
-The following resources are helpful for understanding how the Go2's sensors and how they interact with the Unitree SDK:
+The following resources are helpful for understanding the sensors and how they interact with the Unitree SDK:
 - [LiDAR Service Interface](https://support.unitree.com/home/en/developer/LiDAR_service)
 - [SLAM and Nav Services](https://support.unitree.com/home/en/developer/SLAM%20and%20Navigation_service) 
 
