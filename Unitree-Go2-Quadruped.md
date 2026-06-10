@@ -9,7 +9,6 @@ For more details visit the following sections of the Unitree Docs:
 - [Expansion Doc Config](https://support.unitree.com/home/en/developer/module_update)
 
 #### Go2 Networking Configuration
-Connecting with SSH
 1. Connect to the Go2 via an Ethernet cable
 2. Change the **IPv4** address of your Ethernet port to ```192.168.123.99```
 3. Test your connection to the Go2 using ping:
