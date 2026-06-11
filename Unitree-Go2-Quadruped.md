@@ -45,7 +45,7 @@ The following resources are helpful for understanding the sensors and how they i
 
 #### Go2 Mid360 LiDAR Config
 Using the Mid360 LiDAR requires configuration before it can be used.
-1. Connect to the Go2 via Ethernet
+1. Connect to the Go2 via Ethernet and disable obstacle avoidance using the controller
 2. Follow the steps in [Go2 Networking Configuration](go2-networking-configuration) and connect to the NVIDIA Orin using ssh
 > [!WARNING]
 > When connecting to the NVIDIA Orin, you will be prompted to select a ROS2 version. Sourcing a ROS2 version will conflict with the SLAM packages used by the Go2. Hit the **ENTER** key to skip this.
