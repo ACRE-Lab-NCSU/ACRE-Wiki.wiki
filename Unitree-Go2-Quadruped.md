@@ -20,9 +20,10 @@ ping 192.168.123.20   # For the Livox mid 360 LiDAR
 #### Connecting via ssh
 Once connection is established run the following command to ssh into the Go2:
 ```shell
-ssh 192.168.123.161 # For the the Go2's onboard computer (password = 123)
-ssh 192.168.123.18 # For the Go2's NVIDIA Jetson Orin (password = 123)
+ssh unitree@192.168.123.161 # For the the Go2's onboard computer (password = 123)
+ssh unitree@192.168.123.18 # For the Go2's NVIDIA Jetson Orin (password = 123)
 ```
+The Orin will prompt you to select a ros version. Hit the **ENTER** key to skip this.
 
 #### Connecting a Display
 1. Connect the Go2 to a monitor using a USB-c to HDMI adampter
