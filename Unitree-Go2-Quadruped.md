@@ -120,4 +120,13 @@ Ensure that you have already followed the steps in [Go2 Networking Configuration
 - Set the Global Fixed Frame to ```livox_frame```
 - In the left pane, select Add->By topic->unitree->slam_lidar
 - Set the ```Decay time``` of the LiDAR topic to a value >= 1. I like 5.
+- run:
+```shell
+ros2 launch rko_lio odometry.launch.py \
+    lidar_topic:=/unitree/slam_lidar/points \
+    imu_topic:=/unitree/slam_lidar/imu \
+    base_frame:=livox_frame \
+    imu_frame:=livox_frame \
+    rviz:=true
+```
 
