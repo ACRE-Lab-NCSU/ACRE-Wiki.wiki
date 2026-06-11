@@ -116,3 +116,8 @@ Ensure that you have already followed the steps in [Go2 Networking Configuration
 3. Run ```source ./unitree_setup.bash```
 4. Run ```ros2 topic list``` to test your installation
 
+#### RViz2 Settings
+- Set the Global Fixed Frame to ```livox_frame```
+- In the left pane, select Add->By topic->unitree->slam_lidar
+- Set the ```Decay time``` of the LiDAR topic to a value >= 1. I like 5.
+
