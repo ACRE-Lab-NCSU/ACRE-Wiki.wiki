@@ -35,6 +35,7 @@ password: 123
 ## SLAM Stack
 #### Overview
 Our SLAM stack uses the following libraries:
+- [GLIM](https://github.com/koide3/glim)
 - [Unitree ROS2](https://github.com/unitreerobotics/unitree_ros2)
 - [Livox ROS2 Driver](https://prbonn.github.io/rko_lio/pages/ros.html)
 - [Realsense ROS](https://github.com/realsenseai/realsense-ros)
@@ -105,7 +106,7 @@ cd /unitree/module/unitree_slam/bin
 1. Install the [acre_slam]() package
 2. Build and run the Docker container:
 ```shell
-docker build -t acre_slam .
+docker build --build-arg CUDA=true -t acre_slam . # Use CUDA=false if you don't want to use the gpu
 ./run.bash
 ```
 
@@ -116,17 +117,9 @@ Ensure that you have already followed the steps in [Go2 Networking Configuration
 3. Run ```source ./unitree_setup.bash```
 4. Run ```ros2 topic list``` to test your installation
 
-#### RViz2 Settings
-- Set the Global Fixed Frame to ```livox_frame```
-- In the left pane, select Add->By topic->unitree->slam_lidar
-- Set the ```Decay time``` of the LiDAR topic to a value >= 1. I like 5.
-- run:
+#### Running GLIM SLAM
+- Run the following command:
 ```shell
-ros2 launch rko_lio odometry.launch.py \
-    lidar_topic:=/unitree/slam_lidar/points \
-    imu_topic:=/unitree/slam_lidar/imu \
-    base_frame:=livox_frame \
-    imu_frame:=livox_frame \
-    rviz:=true
+ros2 run glim_ros glim_rosnode --ros-args -p config_path:=/workspace/config/
 ```
 
