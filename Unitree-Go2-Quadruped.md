@@ -116,10 +116,18 @@ Ensure that you have already followed the steps in [Go2 Networking Configuration
 2. In ```unitree_setup.bash``` set ```NetworkInterface name="your_interface_name"```
 3. Run ```source ./unitree_setup.bash```
 4. Run ```ros2 topic list``` to test your installation
+5. You can turn off the Go2s onboard LiDAR with the following commands:
+```shell
+# Turn the LiDAR off
+ros2 topic pub /utlidar/switch std_msgs/msg/String "data: 'OFF'" --once
+
+# Turn it back on
+ros2 topic pub /utlidar/switch std_msgs/msg/String "data: 'ON'" --once
+```
 
 #### Running GLIM SLAM
 - Run the following command:
 ```shell
-ros2 run glim_ros glim_rosnode --ros-args -p config_path:=/workspace/config/
+ros2 run glim_ros glim_rosnode --ros-args -p config_path:=/workspace/src/acre_slam/config/glim
 ```
 
