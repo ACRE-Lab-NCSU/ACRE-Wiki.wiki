@@ -16,7 +16,7 @@ The following resources are helpful for understanding the sensors and how they i
 #### Go2 Mid360 LiDAR Config
 Using the Mid360 LiDAR requires configuration before it can be used.
 1. Connect to the Go2 via Ethernet and disable obstacle avoidance using the controller
-2. Follow the steps in [Go2 Networking Configuration](go2-networking-configuration) and connect to the NVIDIA Orin using ssh
+2. Follow the steps in [Go2 Networking Configuration](https://github.com/ACRE-Lab-NCSU/ACRE-Wiki/wiki/Unitree-Go2#go2-networking-configuration) and connect to the NVIDIA Orin using ssh
 > [!WARNING]
 > When connecting to the NVIDIA Orin, you will be prompted to select a ROS2 version. Sourcing a ROS2 version will conflict with the SLAM packages used by the Go2. Hit the **ENTER** key to skip this.
 3. Check that the data reception and transmission buffer sizes are set correctly:
@@ -80,7 +80,7 @@ docker build --build-arg CUDA=true -t acre_slam . # Use CUDA=false if you don't 
 ```
 
 #### ROS2 Network Configuration
-Ensure that you have already followed the steps in [Go2 Networking Configuration](go2-networking-configuration)
+Ensure that you have already followed the steps in [Go2 Networking Configuration](https://github.com/ACRE-Lab-NCSU/ACRE-Wiki/wiki/Unitree-Go2#go2-networking-configuration)
 1. Run ```ifconfig``` in a terminal and copy the name of the **Network Interface** connected to the Go2
 2. In ```unitree_setup.bash``` set ```NetworkInterface name="your_interface_name"```
 3. Run ```source ./unitree_setup.bash```
