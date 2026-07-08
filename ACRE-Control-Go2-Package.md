@@ -1,5 +1,5 @@
 ## Introduction
-The **acre_ctrl** package is a ROS2 package used to write and run control algorithms for the Unitree Go2. Before using **acre_ctrl**, please familiarize yourself with the steps to [connect with the Go2](https://github.com/ACRE-Lab-NCSU/ACRE-Wiki/wiki/Unitree-Go2-Quadruped/).
+The **[acre_ctrl](https://github.com/ACRE-Lab-NCSU/acre_ctrl)** package is a ROS2 package used to write and run control algorithms for the Unitree Go2. Before using **acre_ctrl**, please familiarize yourself with the steps to [connect with the Go2](https://github.com/ACRE-Lab-NCSU/ACRE-Wiki/wiki/Unitree-Go2-Quadruped/).
 
 ## Using acre_ctrl
 #### Sportmode Driver
