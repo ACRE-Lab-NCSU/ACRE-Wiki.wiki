@@ -63,13 +63,6 @@ cd /unitree/module/unitree_slam/bin
 # If you encounter a segfault, try running:
 # LD_LIBRARY_PATH=/opt/unitree_robotics/lib:$LD_LIBRARY_PATH ./mid360_driver
 ``` 
-7. To activate the SLAM service, run:
-```shell
-cd /unitree/module/unitree_slam/bin
-./unitree_slam # & to run it in the background
-# If you encounter a segfault, try running:
-# LD_LIBRARY_PATH=/opt/unitree_robotics/lib:$LD_LIBRARY_PATH ./unitree_slam
-```
 
 #### Installation
 1. Install the [acre_slam]() package
@@ -98,4 +91,11 @@ ros2 topic pub /utlidar/switch std_msgs/msg/String "data: 'ON'" --once
 - Run the following command:
 ```shell
 ros2 run glim_ros glim_rosnode --ros-args -p config_path:=/workspace/src/acre_slam/config/glim
+```
+
+#### Running Nav2 Costmap
+- Ensure that GLIM is running, then run the following command:
+```shell
+ros2 launch acre_slam nav2_costmap.launch.py
+```
 ```
