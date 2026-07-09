@@ -58,6 +58,7 @@ The input to the ```compute``` function is a ```ComponentRegistry```. This class
 ```python
 @dataclass
 class ComponentRegistry:
+    dt:             Optional[float]             = None
     pose:           Optional[Pose]              = None
     odom:           Optional[Odometry]          = None
     goal:           Optional[Pose]              = None
@@ -77,7 +78,7 @@ To define which of the inputs you algorithm uses, you must use the ```@component
 To understand how to write algorithm code for **acre_ctrl** refer to this simple example:
 ```python
 from acre_ctrl.algorithm import ComponentRegistry, ControlAlgorithm, components
-from geometry_msgs.msg import Twist, Pose
+from geometry_msgs.msg import Twist
 
 @components("odom")
 class MyAlgo(ControlAlgorithm):
