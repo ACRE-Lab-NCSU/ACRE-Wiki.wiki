@@ -56,7 +56,7 @@ class ControlAlgorithm(ABC):
         ...
 ```
 
-The input to the ```compute``` function is a ```ComponentRegistry```. This class stores all the possible inputs available for algorithm authors. When writing an algorithm you can access the input components you need using ROS2 types.
+The input to the ```compute``` function is a ```ComponentRegistry```. This class stores all inputs available for algorithm authors. When writing an algorithm you can access the input components you need using ROS2 types.
 ```python
 @dataclass
 class ComponentRegistry:
