@@ -51,9 +51,6 @@ ros2 run acre_ctrl control_node --ros-args -p algorithm:=/workspace/src/acre_ctr
 Control algorithms must implement a ```compute``` function
 ```python
 class ControlAlgorithm(ABC):
-    def init(self) -> None:
-        pass
-
     @abstractmethod
     def compute(self, input: ComponentRegistry) -> Twist:
         ...
