@@ -1,5 +1,5 @@
 ## Index
-For guides on using the ACRE Ros2 packages view these resources
+For guides on using the ACRE ROS2 packages view these resources
 * [ACRE SLAM](https://github.com/ACRE-Lab-NCSU/ACRE-Wiki/wiki/ACRE-SLAM-Go2-Packge)
 * [ACRE Control](https://github.com/ACRE-Lab-NCSU/ACRE-Wiki/wiki/ACRE-Control-Go2-Package)
 
