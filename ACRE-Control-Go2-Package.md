@@ -1,6 +1,11 @@
 ## Introduction
 The **[acre_ctrl](https://github.com/ACRE-Lab-NCSU/acre_ctrl)** package is a ROS2 package used to write and run control algorithms for the Unitree Go2. Before using **acre_ctrl**, please familiarize yourself with the basics of using the [Unitree Go2](https://github.com/ACRE-Lab-NCSU/ACRE-Wiki/wiki/Unitree-Go2-Quadruped/).
 
+![acre_ctrl_img](https://github.com/ACRE-Lab-NCSU/ACRE-Wiki/blob/main/figs/acre_ctrl_diagram.png)
+
+> [!Note]
+> Only the **/cmd_vel** and **/sport_odom** topics were included in this diagram. All sensor subscribers connect to corresponding topics. These topics can be edited in the node configuration. 
+
 ## Using acre_ctrl
 #### Sportmode Driver
 All control algorithms communicate with the ```sportmode_driver``` node. This node is responsible for communicating with the Unitree SDK and executing control commands on the Go2. To start the **sportmode_driver** node run:
