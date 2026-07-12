@@ -18,7 +18,7 @@ ros2 run acre_ctrl sportmode_driver
 | gait                 | classic | Classic or Agile | The Go2's gait. See the [Go2 Docs](https://support.unitree.com/home/en/developer/Motion_Services_Interface_V2.0) for more information |
 
 
-#### Using Python Algorithms with the Control Node
+#### Control Node
 **acre_ctrl** allows users to write simple algorithm classes in Python and then dynamically load these classes into the control loop to be executed. An algorithm class can be executed using the following command. Note that generally you should run the ```sportmode_driver``` and then the ```control_node```.
 ```shell
 ros2 run acre_ctrl control_node --ros-args -p algorithm:=/path/to/algorithm.py
