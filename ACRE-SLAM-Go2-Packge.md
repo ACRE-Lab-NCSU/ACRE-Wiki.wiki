@@ -2,7 +2,7 @@
 ## Introduction
 The **acre_slam** package is a ROS2 SLAM package for the Unitree Go2. Before using **acre_slam**, please familiarize yourself with the basics of using the [Unitree Go2](https://github.com/ACRE-Lab-NCSU/ACRE-Wiki/wiki/Unitree-Go2-Quadruped/).
 
-#### Overview
+#### Resources
 Our SLAM stack uses the following libraries:
 - [GLIM](https://github.com/koide3/glim)
 - [Unitree ROS2](https://github.com/unitreerobotics/unitree_ros2)
@@ -64,6 +64,7 @@ cd /unitree/module/unitree_slam/bin
 # LD_LIBRARY_PATH=/opt/unitree_robotics/lib:$LD_LIBRARY_PATH ./mid360_driver
 ``` 
 
+## ACRE SLAM
 #### Installation
 1. Install the [acre_slam]() package
 2. Build and run the Docker container:
@@ -71,14 +72,7 @@ cd /unitree/module/unitree_slam/bin
 docker build --build-arg CUDA=true -t acre_slam . # Use CUDA=false if you don't want to use the gpu
 ./run.bash
 ```
-
-#### ROS2 Network Configuration
-Ensure that you have already followed the steps in [Go2 Networking Configuration](https://github.com/ACRE-Lab-NCSU/ACRE-Wiki/wiki/Unitree-Go2#go2-networking-configuration)
-1. Run ```ifconfig``` in a terminal and copy the name of the **Network Interface** connected to the Go2
-2. In ```unitree_setup.bash``` set ```NetworkInterface name="your_interface_name"```
-3. Run ```source ./unitree_setup.bash```
-4. Run ```ros2 topic list``` to test your installation
-5. You can turn off the Go2s onboard LiDAR with the following commands:
+3. If you wish to turn off the Go2's onboard LiDAR run: 
 ```shell
 # Turn the LiDAR off
 ros2 topic pub /utlidar/switch std_msgs/msg/String "data: 'OFF'" --once
