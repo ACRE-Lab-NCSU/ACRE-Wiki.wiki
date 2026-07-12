@@ -1,4 +1,3 @@
-# ACRE SLAM
 ## Introduction
 The **acre_slam** package is a ROS2 SLAM package for the Unitree Go2. Before using **acre_slam**, please familiarize yourself with the basics of using the [Unitree Go2](https://github.com/ACRE-Lab-NCSU/ACRE-Wiki/wiki/Unitree-Go2-Quadruped/).
 
