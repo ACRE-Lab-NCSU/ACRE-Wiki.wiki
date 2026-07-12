@@ -12,7 +12,7 @@ All control algorithms communicate with the ```sportmode_driver``` node. This no
 ```shell
 ros2 run acre_ctrl sportmode_driver
 ``` 
-#### sportmode_driver params:
+**sportmode_driver params:**
 | Parameter            | Default | Options | Description |
 | -------------------- | ------- | - | ----------- |
 | gait                 | classic | Classic or Agile | The Go2's gait. See the [Go2 Docs](https://support.unitree.com/home/en/developer/Motion_Services_Interface_V2.0) for more information |
@@ -24,7 +24,7 @@ ros2 run acre_ctrl sportmode_driver
 ros2 run acre_ctrl control_node --ros-args -p algorithm:=/path/to/algorithm.py
 ```
 
-#### control_node params:
+**control_node params:**
 | Parameter            |        Default             | Description |
 | -------------------- | -------------------------- | ----------- |
 | algorithm            | None                       | The path to the control algorithm to execute |
