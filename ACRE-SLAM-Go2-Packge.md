@@ -59,7 +59,7 @@ T_Dog2lidar: [0.0, 0.0, 0.0, 0.0, 0.226, 0.0]
 6. To activate the Mid360 LiDAR driver, run:
 ```shell
 cd /unitree/module/unitree_slam/bin
-./mid360_driver # & to run it in the background
+./mid360_driver
 # If you encounter a segfault, try running:
 # LD_LIBRARY_PATH=/opt/unitree_robotics/lib:$LD_LIBRARY_PATH ./mid360_driver
 ``` 
