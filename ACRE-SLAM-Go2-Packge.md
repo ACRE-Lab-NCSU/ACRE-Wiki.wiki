@@ -98,4 +98,3 @@ ros2 run glim_ros glim_rosnode --ros-args -p config_path:=/workspace/src/acre_sl
 ```shell
 ros2 launch acre_slam nav2_costmap.launch.py
 ```
-```
