@@ -31,7 +31,7 @@ sudo su
 echo "net.core.rmem_max=52428800" >> /etc/sysctl.conf
 echo "net.core.wmem_max=52428800" >> /etc/sysctl.conf
 sysctl -p
-``` 
+```
 
 ## Livox SDK and ROS2 Driver
 > [!Note]
@@ -107,6 +107,13 @@ ros2 topic pub /utlidar/switch std_msgs/msg/String "data: 'OFF'" --once
 
 # Turn it back on
 ros2 topic pub /utlidar/switch std_msgs/msg/String "data: 'ON'" --once
+```
+
+#### Running Livox Driver
+- Run the following command in the Go2s shell session:
+```shell
+ros2 launch livox_ros_driver2 msg_MID360_launch.py # For just messages
+ros2 launch livox_ros_driver2 rviz_MID360_launch.py  # For Rviz
 ```
 
 #### Running GLIM SLAM
