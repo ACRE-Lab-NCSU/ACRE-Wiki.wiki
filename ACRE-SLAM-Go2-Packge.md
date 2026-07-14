@@ -67,7 +67,7 @@ cd /unitree/module/unitree_slam/bin
 > [!Note]
 > If you are using one of the ACRE Go2s, the Livox SDK and ROS2 Driver are likely already installed.
 #### Installation
-1. Install the [Livox SDK ROS2 Driver](https://github.com/livox-SDK/livox_ros_driver2). We recommend installing the sdk in ```/opt/livox_ws/src/livox_ros_driver2```
+1. Install the [Livox SDK ROS2 Driver](https://github.com/livox-SDK/livox_ros_driver2). We recommend installing the sdk in ```~/livox_ws/src/livox_ros_driver2```
 2. Build the package for ROS2 Foxy
 ```shell
 source /opt/ros/foxy/setup.sh
