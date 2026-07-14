@@ -63,6 +63,64 @@ cd /unitree/module/unitree_slam/bin
 # LD_LIBRARY_PATH=/opt/unitree_robotics/lib:$LD_LIBRARY_PATH ./mid360_driver
 ``` 
 
+## Livox SDK and ROS2 Driver
+> [!Note]
+> If you are using one of the ACRE Go2s, the Livox SDK and ROS2 Driver are likely already installed.
+#### Installation
+1. Install the [Livox SDK ROS2 Driver](https://github.com/livox-SDK/livox_ros_driver2). We recommend installing the sdk in ```/opt/livox_ws/src/livox_ros_driver2```
+2. Build the package for ROS2 Foxy
+```shell
+source /opt/ros/foxy/setup.sh
+./build.sh ROS2
+```
+
+#### MID360 LiDAR Configuration
+Edit ```config/MID360_config.json``` to match the following configuration
+```json
+{
+  "lidar_summary_info" : {
+    "lidar_type": 8
+  },
+  "MID360": {
+    "lidar_net_info" : {
+      "cmd_data_port": 56100,
+      "push_msg_port": 56200,
+      "point_data_port": 56300,
+      "imu_data_port": 56400,
+      "log_data_port": 56500
+    },
+    "host_net_info" : {
+      "cmd_data_ip" : "192.168.123.18",
+      "cmd_data_port": 56101,
+      "push_msg_ip": "192.168.123.18",
+      "push_msg_port": 56201,
+      "point_data_ip": "192.168.123.18",
+      "point_data_port": 56301,
+      "imu_data_ip" : "192.168.123.18",
+      "imu_data_port": 56401,
+      "log_data_ip" : "",
+      "log_data_port": 56501
+    }
+  },
+  "lidar_configs" : [
+    {
+      "ip" : "192.168.123.20",
+      "pcl_data_type" : 1,
+      "pattern_mode" : 0,
+      "extrinsic_parameter" : {
+        "roll": 0.0,
+        "pitch": 0.0,
+        "yaw": 0.0,
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    }
+  ]
+}
+
+``` 
+
 ## ACRE SLAM
 #### Installation
 1. Install the [acre_slam]() package
