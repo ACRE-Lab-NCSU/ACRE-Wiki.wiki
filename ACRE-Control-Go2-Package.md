@@ -41,7 +41,7 @@ ros2 run acre_ctrl control_node --ros-args -p algorithm:=/path/to/algorithm.py
 This example uses the acre_ctrl stack to make the Go2 spin in place.
 ```shell
 ros2 run acre_ctrl sportmode_driver --ros-args -p gait:="classic"
-ros2 run acre_ctrl control_node --ros-args -p algorithm:=/workspace/src/acre_ctrl/example/spin_example.py
+ros2 run acre_ctrl control_node --ros-args -p algorithm:=/workspace/src/acre_ctrl/acre_ctrl/algorithm/spin_example.py
 ```
 
 ## Writing Algorithms for acre_ctrl
