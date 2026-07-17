@@ -46,7 +46,7 @@ source /opt/ros/foxy/setup.sh
 ```
 
 #### MID360 LiDAR Configuration
-Edit ```config/MID360_config.json``` to match the following configuration
+Edit ```~/livox_ws/src/livox_ros_driver2/config/MID360_config.json ``` to match the following configuration
 ```json
 {
   "lidar_summary_info" : {
@@ -109,12 +109,37 @@ ros2 topic pub /utlidar/switch std_msgs/msg/String "data: 'OFF'" --once
 ros2 topic pub /utlidar/switch std_msgs/msg/String "data: 'ON'" --once
 ```
 
-#### Running Livox Driver
-- Run the following command in the Go2s shell session:
+#### Start the Livox Driver
+1. Source ```livox_ws```
+```shell
+cd livox_ws
+source install/setup.bash
+```
+2. Run the following command in the Go2s shell session:
 ```shell
 ros2 launch livox_ros_driver2 msg_MID360_launch.py # For just messages
 ros2 launch livox_ros_driver2 rviz_MID360_launch.py  # For Rviz
 ```
+
+#### FastLIO
+1. Confirm that ```acre_slam/config/fast_lio2/mid360.yaml``` matches the following:
+```json
+extrinsic_est_en: false      # true: enable the online estimation of IMU-LiDAR extrinsic
+extrinsic_T: [ -0.011, -0.02329, 0.04412 ]
+extrinsic_R: [ -0.9743701, 0., 0.2249511,
+                    0.   , 1.,      0., 
+               -0.2249511, 0., 0.9743701]
+```
+2. Run the following command:
+```shell
+ros2 launch fast_lio mapping.launch.py config_file:=/workspace/src/acre_slam/config/fast_lio2/mid360.yaml 
+```
+After you are done mapping, you can evoke the ```/map_save``` service to save your map as a PCL file. The file will be save to ```/opt/fastlio_ws/src/FAST_LIO/PCD/```
+```shell
+ros2 service call /map_save std_srvs/srv/Trigger {}
+```
+> [!Note]
+> FastLIO2 produces two frames. ```camera_init``` corresponds to a fixed map frame. ```body``` corresponds to a moving odometry frame.
 
 #### Running GLIM SLAM
 - Run the following command:
