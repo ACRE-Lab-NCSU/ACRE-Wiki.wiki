@@ -121,7 +121,7 @@ ros2 launch livox_ros_driver2 msg_MID360_launch.py # For just messages
 ros2 launch livox_ros_driver2 rviz_MID360_launch.py  # For Rviz
 ```
 
-#### FastLIO
+#### FastLIO2
 1. Confirm that ```acre_slam/config/fast_lio2/mid360.yaml``` matches the following:
 ```json
 extrinsic_est_en: false      # true: enable the online estimation of IMU-LiDAR extrinsic
@@ -141,13 +141,13 @@ ros2 service call /map_save std_srvs/srv/Trigger {}
 > [!Note]
 > FastLIO2 produces two frames. ```camera_init``` corresponds to a fixed map frame. ```body``` corresponds to a moving odometry frame.
 
-#### Running GLIM SLAM
+#### GLIM
 - Run the following command:
 ```shell
 ros2 run glim_ros glim_rosnode --ros-args -p config_path:=/workspace/src/acre_slam/config/glim
 ```
 
-#### Running Nav2 Costmap
+#### Nav2 Costmap
 - Ensure that GLIM is running, then run the following command:
 ```shell
 ros2 launch acre_slam nav2_costmap.launch.py
