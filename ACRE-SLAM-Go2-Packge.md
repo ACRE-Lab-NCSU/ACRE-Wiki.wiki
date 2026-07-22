@@ -3,7 +3,7 @@ The **acre_slam** package is a ROS2 SLAM package for the Unitree Go2. Before usi
 
 #### Resources
 Our SLAM stack uses the following libraries:
-- [GLIM](https://github.com/koide3/glim)
+- [FAST-LIO2](https://github.com/hku-mars/fast_lio)
 - [Unitree ROS2](https://github.com/unitreerobotics/unitree_ros2)
 - [Livox ROS2 Driver](https://prbonn.github.io/rko_lio/pages/ros.html)
 - [Realsense ROS](https://github.com/realsenseai/realsense-ros)
@@ -94,10 +94,10 @@ Edit ```~/livox_ws/src/livox_ros_driver2/config/MID360_config.json ``` to match 
 
 ## ACRE SLAM
 #### Installation
-1. Install the [acre_slam]() package
+1. Install the [acre_slam](https://github.com/ACRE-Lab-NCSU/acre_slam) package
 2. Build and run the Docker container:
 ```shell
-docker build --build-arg CUDA=true -t acre_slam . # Use CUDA=false if you don't want to use the gpu
+docker build -t acre_slam .
 ./run.bash
 ```
 3. If you wish to turn off the Go2's onboard LiDAR run: 
@@ -117,8 +117,8 @@ source install/setup.bash
 ```
 2. Run the following command in the Go2s shell session:
 ```shell
-ros2 launch livox_ros_driver2 msg_MID360_launch.py # For just messages
-ros2 launch livox_ros_driver2 rviz_MID360_launch.py  # For Rviz
+ros2 launch livox_ros_driver2 msg_MID360_launch.py   # This is the message type consumed by acre_slam
+ros2 launch livox_ros_driver2 rviz_MID360_launch.py  # For viewing the LiDAR scan in rviz only 
 ```
 
 #### FastLIO2
@@ -140,18 +140,6 @@ ros2 service call /map_save std_srvs/srv/Trigger {}
 ```
 > [!Note]
 > FastLIO2 produces two frames. ```camera_init``` corresponds to a fixed map frame. ```body``` corresponds to a moving odometry frame.
-
-#### GLIM
-- Run the following command:
-```shell
-ros2 run glim_ros glim_rosnode --ros-args -p config_path:=/workspace/src/acre_slam/config/glim
-```
-
-#### Nav2 Costmap
-- Ensure that GLIM is running, then run the following command:
-```shell
-ros2 launch acre_slam nav2_costmap.launch.py
-```
 
 ## Unitree SLAM Packages
 If you would prefer to use the provided Unitree SLAM packages, please configure these settings
