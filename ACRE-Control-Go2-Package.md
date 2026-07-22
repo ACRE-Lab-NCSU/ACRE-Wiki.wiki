@@ -31,7 +31,7 @@ ros2 run acre_ctrl control_node --ros-args -p algorithm:=/path/to/algorithm.py
 | frequency(Hz)        | 10.0                       | The frequency to run the control algorithm at |
 | pose_topic           | /mocap_pose                | Pose topic name |
 | odom_topic           | /sport_odom                | Odometry topic name |
-| map_topic            | /map                       | Map topic name |
+| map_topic            | /acre/sdf_cbf              | Map topic name |
 | point_cloud_topic    | /unitree/slam_lidar/points | Point Cloud topic name |
 | imu_topic            | /unitree/slam_lidar/imu    | IMU topic name |
 | path_topic           | /plan                      | Plan topic name |
@@ -41,7 +41,7 @@ ros2 run acre_ctrl control_node --ros-args -p algorithm:=/path/to/algorithm.py
 This example uses the acre_ctrl stack to make the Go2 spin in place.
 ```shell
 ros2 run acre_ctrl sportmode_driver --ros-args -p gait:="classic"
-ros2 run acre_ctrl control_node --ros-args -p algorithm:=/workspace/src/acre_ctrl/acre_ctrl/algorithm/spin_example.py
+ros2 run acre_ctrl control_node --ros-args -p algorithm:=/acre_ctrl/algorithm/spin_example.py
 ```
 
 ## Writing Algorithms for acre_ctrl
@@ -67,7 +67,7 @@ class ComponentRegistry:
     path:           Optional[Path]              = None
     traj:           Optional[JointTrajectory]   = None
     point_cloud:    Optional[PointCloud2]       = None
-    map:            Optional[OccupancyGrid]     = None
+    map:            Optional[GridMap]           = None
     imu:            Optional[Imu]               = None
 ```
 
